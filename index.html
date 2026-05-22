@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A pristine static portfolio replica built with pure HTML, Tailwind CSS, and vanilla JS, ready for GitHub Pages." />
+    <title>Creative Portfolio | Visual Artist & Designer</title>
+  </head>
+  <body class="bg-[#13162a] text-gray-100 min-h-screen flex flex-col font-sans transition-colors duration-300">
+    <!-- Overlay Sidebar Navigation -->
+    <div id="mobile-menu" class="fixed inset-0 bg-[#13162a]/95 backdrop-blur-md z-50 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col justify-between p-8 sm:p-12">
+      <div class="flex justify-between items-center">
+        <!-- Monogram Logo -->
+        <a id="menu-logo-link" href="#" class="flex items-center space-x-2">
+          <svg id="menu-logo-svg" class="w-10 h-10 text-white" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="15" width="40" height="40" stroke="currentColor" stroke-width="8" rx="2" />
+            <rect x="45" y="45" width="40" height="40" stroke="#fddb27" stroke-width="8" rx="2" />
+          </svg>
+        </a>
+        <!-- Close Menu Button -->
+        <button id="close-menu-btn" class="text-white hover:text-[#fddb27] transition-colors p-2" aria-label="Close menu">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="menu-nav-links" class="flex flex-col space-y-6 text-4xl sm:text-5xl font-display font-medium tracking-tight">
+        <a id="nav-item-home" href="#" class="hover:text-[#fddb27] transition-colors inline-block w-fit">home.</a>
+        <a id="nav-item-projects" href="#portfolio-section" class="hover:text-[#fddb27] transition-colors inline-block w-fit">projects.</a>
+        <a id="nav-item-about" href="#design-section" class="hover:text-[#fddb27] transition-colors inline-block w-fit">services.</a>
+        <a id="nav-item-contact" href="#contact-section" class="hover:text-[#fddb27] transition-colors inline-block w-fit">contact.</a>
+      </nav>
+
+      <div id="menu-footer" class="border-t border-gray-800 pt-6 text-sm text-gray-400 flex flex-col sm:flex-row justify-between gap-4">
+        <p id="menu-footer-phone">+ 1 (234) 567-891  /  + 1 (234) 987-654</p>
+        <p id="menu-footer-copy">© 2026 Creative Portfolio.</p>
+      </div>
+    </div>
+
+    <!-- Top Header -->
+    <header id="main-header" class="w-full bg-[#13162a] py-6 px-6 md:px-12 flex justify-between items-center sticky top-0 z-40 border-b border-gray-900/50 backdrop-blur-md bg-opacity-95">
+      <!-- Logo Monogram -->
+      <a id="header-logo-link" href="#" class="flex items-center space-x-2 group">
+        <svg id="header-logo-svg" class="w-10 h-10 text-white group-hover:rotate-6 transition-transform" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="15" y="15" width="40" height="40" stroke="currentColor" stroke-width="8" rx="2" />
+          <rect x="45" y="45" width="40" height="40" stroke="#fddb27" stroke-width="8" rx="2" />
+        </svg>
+      </a>
+
+      <!-- Hamburger Menu -->
+      <button id="open-menu-btn" class="text-white hover:text-[#fddb27] transition-colors p-2 flex flex-col justify-center items-end space-y-1.5 focus:outline-none" aria-label="Open menu">
+        <span class="w-8 h-0.5 bg-white transition-all transform duration-300"></span>
+        <span class="w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span class="w-8 h-0.5 bg-white transition-all transform duration-300"></span>
+      </button>
+    </header>
+
+    <main id="main-content" class="flex-grow">
+      <!-- Splitscreen Hero Section -->
+      <section id="hero-section" class="w-full flex flex-col md:flex-row min-h-[500px]">
+        <!-- Left: Black and White Male Portrait -->
+        <div id="hero-portrait-container" class="w-full md:w-1/2 bg-white flex items-center justify-center overflow-hidden relative group">
+          <img id="hero-portrait-img" 
+               src="/src/assets/images/hero_portrait_1779425633604.png" 
+               alt="Bearded Designer Studio Portrait" 
+               referrerpolicy="no-referrer"
+               class="w-full h-full object-cover min-h-[500px] max-h-[700px] select-none transition-transform duration-700 ease-out group-hover:scale-105 filter grayscale contrast-115 shrink-0" />
+        </div>
+
+        <!-- Right: Solar Yellow Info Card -->
+        <div id="hero-info-card" class="w-full md:w-1/2 bg-[#fddb27] text-[#13162a] p-12 md:p-20 flex flex-col justify-between min-h-[500px]">
+          <div id="hero-info-text-wrapper" class="max-w-md">
+            <p id="hero-info-description" class="font-display font-medium text-xl md:text-2xl lg:text-3xl leading-relaxed tracking-tight text-justify">
+              Professional designer & visual artist. I strive to create deep, everlasting designs that achieve the absolute balance between pristine aesthetics and direct interactive utility.
+            </p>
+          </div>
+          <div id="hero-info-action" class="flex items-end justify-between mt-12 md:mt-0">
+            <p id="hero-info-tagline" class="font-mono text-sm tracking-wider uppercase font-semibold">branding & visuals  /</p>
+            <a id="hero-info-arrow" href="#design-section" class="bg-[#13162a] text-[#fddb27] p-5 rounded-full hover:scale-110 active:scale-95 transition-all shadow-md group border border-transparent hover:border-[#fddb27]" aria-label="Scroll to designer details">
+              <svg class="w-8 h-8 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="0" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- portfolio & design Section -->
+      <section id="design-section" class="bg-[#13162a] pt-12 pb-24 px-6 md:px-12 relative">
+        <!-- Giant "portfolio" Text Overlay, crossing the sections -->
+        <div id="portfolio-title-overlay" class="w-full select-none select-none pointer-events-none mb-12 transform -translate-y-6 md:-translate-y-12">
+          <h1 class="font-display font-extrabold text-[#f3f4f6] text-6xl sm:text-8xl md:text-9xl tracking-tighter leading-none opacity-90 select-none">
+            portfolio
+          </h1>
+        </div>
+
+        <div id="design-header-grid" class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+          <!-- design Main Section Title -->
+          <div class="col-span-1 md:col-span-5 flex flex-col">
+            <h2 id="design-title" class="font-display font-bold text-4xl sm:text-6xl md:text-7xl tracking-tight text-white lowercase">
+              design
+            </h2>
+            <p id="design-subtitle" class="font-display font-medium text-lg md:text-xl text-[#fddb27] mt-3">
+              outside, taste on the inside.
+            </p>
+          </div>
+
+          <!-- Description and Read More button -->
+          <div class="col-span-1 md:col-span-7 flex flex-col space-y-6">
+            <p id="design-description-p1" class="text-gray-300 leading-relaxed text-base md:text-lg">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p id="design-description-p2" class="text-gray-400 leading-relaxed text-sm">
+              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+            
+            <div id="design-cta-wrapper" class="pt-4">
+              <a id="design-view-projects-btn" href="#portfolio-section" class="inline-flex items-center px-8 py-4 bg-[#fddb27] text-[#13162a] font-mono text-sm uppercase tracking-wider font-bold hover:bg-white hover:text-[#13162a] transition-all transform hover:-translate-y-1 shadow-lg active:translate-y-0">
+                <span>View Projects</span>
+                <svg class="w-4 h-4 ml-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 13l-7 7-7-7m14-6l-7 7-7-7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Column Portfolio Grid Section -->
+      <section id="portfolio-section" class="w-full bg-[#13162a] pb-24 px-4 md:px-12 border-t border-gray-900/40 pt-16">
+        <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+          <!-- Portfolio items will be dynamically injected / rendered here via JS. -->
+          <!-- We output structural fallback cards in HTML so it works perfectly even with JS disabled. -->
+        </div>
+
+        <!-- "LOAD MORE" Dynamic Reveal Button -->
+        <div id="load-more-container" class="w-full flex justify-center mt-12">
+          <button id="load-more-btn" class="px-8 py-4 bg-transparent border-2 border-[#fddb27] text-[#fddb27] hover:bg-[#fddb27] hover:text-[#13162a] transition-all font-mono font-bold text-sm tracking-widest uppercase flex items-center space-x-3 cursor-pointer py-4 scale-100 hover:scale-[1.02] active:scale-[0.98]">
+            <span>load more</span>
+            <svg id="load-more-spinner" class="w-4 h-4 animate-spin hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Contact Us Split-Screen Section -->
+      <section id="contact-section" class="w-full bg-[#fddb27] text-[#13162a] flex flex-col md:flex-row min-h-[500px]">
+        <!-- Left: Form -->
+        <div id="contact-form-card" class="w-full md:w-1/2 p-8 sm:p-12 md:p-20 flex flex-col justify-center border-b md:border-b-0 md:border-r border-[#13162a]/10">
+          <form id="contact-form" autocomplete="off" class="w-full max-w-lg space-y-8">
+            <div id="form-group-name" class="relative">
+              <input id="form-input-name" type="text" required placeholder=" " 
+                     class="peer w-full bg-transparent border-b-2 border-[#13162a]/20 focus:border-[#13162a] py-3 text-[#13162a] placeholder-transparent transition-all font-sans text-lg" />
+              <label id="form-label-name" for="form-input-name" 
+                     class="absolute left-0 top-3 text-[#13162a]/60 select-none pointer-events-none transition-all duration-300 peer-placeholder-shown:text-lg peer-placeholder-shown:top-3 peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#13162a] font-mono uppercase tracking-wider font-semibold">Your Name</label>
+            </div>
+
+            <div id="form-group-email" class="relative">
+              <input id="form-input-email" type="email" required placeholder=" " 
+                     class="peer w-full bg-transparent border-b-2 border-[#13162a]/20 focus:border-[#13162a] py-3 text-[#13162a] placeholder-transparent transition-all font-sans text-lg" />
+              <label id="form-label-email" for="form-input-email" 
+                     class="absolute left-0 top-3 text-[#13162a]/60 select-none pointer-events-none transition-all duration-300 peer-placeholder-shown:text-lg peer-placeholder-shown:top-3 peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#13162a] font-mono uppercase tracking-wider font-semibold">Your Email</label>
+            </div>
+
+            <div id="form-group-message" class="relative">
+              <textarea id="form-input-message" rows="3" required placeholder=" " 
+                        class="peer w-full bg-transparent border-b-2 border-[#13162a]/20 focus:border-[#13162a] py-3 text-[#13162a] placeholder-transparent transition-all font-sans text-lg resize-none"></textarea>
+              <label id="form-label-message" for="form-input-message" 
+                     class="absolute left-0 top-3 text-[#13162a]/60 select-none pointer-events-none transition-all duration-300 peer-placeholder-shown:text-lg peer-placeholder-shown:top-3 peer-focus:-top-4 peer-focus:text-xs peer-focus:text-[#13162a] font-mono uppercase tracking-wider font-semibold">Message</label>
+            </div>
+
+            <button id="form-submit-btn" type="submit" 
+                    class="w-full sm:w-auto px-10 py-4 bg-[#13162a] text-[#fddb27] font-mono uppercase tracking-wider font-bold hover:bg-white hover:text-[#13162a] active:scale-[0.98] transition-all transform hover:-translate-y-0.5 shadow-md flex justify-center items-center cursor-pointer">
+              <span>Submit</span>
+            </button>
+          </form>
+
+          <!-- Success Alert Card -->
+          <div id="form-success-toast" class="hidden mt-6 p-4 bg-emerald-800 text-white flex items-center space-x-3 shadow-lg max-w-lg transition-transform duration-300">
+            <svg class="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <p id="form-success-toast-text" class="text-sm font-medium">Thank you! Your message has been sent successfully. We will call you soon.</p>
+          </div>
+        </div>
+
+        <!-- Right: Contacts info -->
+        <div id="contact-info-card" class="w-full md:w-1/2 p-8 sm:p-12 md:p-20 flex flex-col justify-between min-h-[400px]">
+          <div id="contact-info-headline-wrapper" class="space-y-6">
+            <h3 id="contact-info-title" class="font-display font-bold text-3xl sm:text-5xl tracking-tight text-[#13162a] uppercase leading-none">
+              CONTACT US
+            </h3>
+            
+            <!-- Social SVGs -->
+            <div id="contact-social-row" class="flex items-center space-x-6 pt-2">
+              <a id="social-link-facebook" href="#" class="text-[#13162a] hover:text-white transition-colors" aria-label="Visit Facebook profile">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/>
+                </svg>
+              </a>
+              <a id="social-link-twitter" href="#" class="text-[#13162a] hover:text-white transition-colors" aria-label="Visit Twitter profile">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                </svg>
+              </a>
+              <a id="social-link-instagram" href="#" class="text-[#13162a] hover:text-white transition-colors" aria-label="Visit Instagram profile">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                </svg>
+              </a>
+              <a id="social-link-behance" href="#" class="text-[#13162a] hover:text-white transition-colors" aria-label="Visit Behance profile">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M22 10.5h-5v1.5h5v-1.5zm-5.789 2.762c.162.775.845 1.438 1.83 1.438.932 0 1.579-.475 1.77-1.125h1.968c-.378 1.588-1.785 2.925-3.738 2.925-2.584 0-3.834-1.762-3.834-3.95 0-2.325 1.344-4.05 3.736-4.05 2.502 0 3.525 1.95 3.525 3.725 0 .338-.035.7-.08 1.038h-5.411zm3.363-2.15c-.091-.688-.636-1.162-1.464-1.162-.803 0-1.393.475-1.554 1.162h3.018zm-11.574-3.112h2.955c1.171 0 1.947.6 1.947 1.55 0 .7-.468 1.25-1.254 1.4v.05c1.03.1 1.564.75 1.564 1.625 0 1.15-.968 1.725-2.222 1.725H8v-6.35zm2.84 2.213c.491 0 .783-.225.783-.6s-.292-.575-.783-.575h-1.344v1.175h1.344zm.196 2.65c.575 0 .9-.225.9-.662s-.325-.662-.9-.662h-1.536v1.325h1.536zM0 0v24h24V0H0zm21.365 15.35c-1.127 1.875-3.526 2.65-6.102 2.65-4.482 0-7.263-2.825-7.263-6.5s2.781-6.5 7.263-6.5c3.55 0 5.864 1.825 6.84 4.725H19.53c-.571-1.3-1.696-2.125-3.327-2.125-2.613 0-4.103 1.675-4.103 3.9s1.49 3.9 4.103 3.9c1.693 0 2.871-.875 3.447-2.225h1.715z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div id="contact-info-phone-wrapper" class="mt-8 space-y-4 font-mono select-all">
+            <div id="phone-row-1" class="flex items-center space-x-3 text-lg sm:text-xl font-bold tracking-tight">
+              <svg class="w-5 h-5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+              <span>+ 1 (234) 567-891</span>
+            </div>
+            <div id="phone-row-2" class="flex items-center space-x-3 text-lg sm:text-xl font-bold tracking-tight">
+              <svg class="w-5 h-5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+              <span>+ 1 (234) 987-654</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Copyright Block -->
+    <footer id="global-footer" class="w-full bg-[#13162a] border-t border-gray-900 py-6 px-6 text-center text-xs text-gray-500">
+      <div id="footer-content" class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p id="footer-copyright-text">© 2026 Creative Portfolio. All rights reserved.</p>
+        <p id="footer-philosophy-text" class="italic opacity-80">Design is intelligence made visible.</p>
+      </div>
+    </footer>
+
+    <!-- Interactive Lightbox Modal (For projects) -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-[#13162a]/95 backdrop-blur-lg z-50 transform translate-y-full opacity-0 pointer-events-none transition-all duration-500 ease-in-out flex flex-col">
+      <!-- Lightbox Header -->
+      <div id="lightbox-header" class="w-full py-6 px-6 md:px-12 flex justify-between items-center text-white border-b border-gray-900/30">
+        <div id="lightbox-branding" class="flex items-center space-x-2">
+          <svg class="w-8 h-8 text-white" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="15" width="40" height="40" stroke="currentColor" stroke-width="8" rx="2" />
+            <rect x="45" y="45" width="40" height="40" stroke="#fddb27" stroke-width="8" rx="2" />
+          </svg>
+          <span id="lightbox-meta-index" class="font-mono text-xs text-[#fddb27] font-semibold tracking-wider">PROJECT 01 OF 09</span>
+        </div>
+        <button id="lightbox-close-btn" class="text-white hover:text-[#fddb27] transition-colors p-2" aria-label="Close project view">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Lightbox Body -->
+      <div id="lightbox-body" class="flex-grow flex flex-col lg:flex-row items-center justify-center p-6 md:p-12 overflow-y-auto max-w-7xl mx-auto w-full gap-8">
+        <!-- Close/Prev/Next buttons over layers -->
+        <button id="lightbox-prev-btn" class="hidden lg:flex flex-shrink-0 bg-gray-900/80 hover:bg-[#fddb27] hover:text-[#13162a] text-white p-4 rounded-full transition-all active:scale-95" aria-label="Previous project">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+          </svg>
+        </button>
+
+        <!-- Main Display Content Grid -->
+        <div id="lightbox-content-grid" class="w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-[#181c33]/50 border border-gray-900 p-6 md:p-10 shadow-2xl">
+          <!-- Lightbox Photo -->
+          <div id="lightbox-img-wrapper" class="aspect-[4/3] w-full bg-[#13162a] overflow-hidden flex items-center justify-center border border-gray-900 relative">
+            <img id="lightbox-display-img" src="" alt="Active Project Image" referrerpolicy="no-referrer" class="w-full h-full object-cover select-none transition-all duration-300 transform" />
+          </div>
+
+          <!-- Lightbox Content Text -->
+          <div id="lightbox-info-pane" class="space-y-6 flex flex-col justify-center">
+            <div id="lightbox-topic-bar" class="flex items-center justify-between">
+              <span id="lightbox-display-category" class="font-mono text-xs tracking-widest text-[#fddb27] font-bold uppercase">BRANDING / IDENTITY</span>
+              <span id="lightbox-display-year" class="font-mono text-xs text-gray-500">2026</span>
+            </div>
+            <h4 id="lightbox-display-title" class="font-display font-medium text-3xl sm:text-4xl text-white tracking-tight">Active Project Brand</h4>
+            <div id="lightbox-divider" class="w-12 h-1 bg-[#fddb27]"></div>
+            <p id="lightbox-display-desc" class="text-gray-300 leading-relaxed text-sm md:text-base">
+              A comprehensive detailing of this design solution. We crafted unique elements targeting modern layouts, maintaining structural focus on negative space, premium palettes, and direct emotional resonance with current architectural aesthetics.
+            </p>
+            <div id="lightbox-meta-details-box" class="grid grid-cols-2 gap-4 pt-4 border-t border-gray-800 text-xs font-mono">
+              <div>
+                <p class="text-gray-500">CLIENT</p>
+                <p id="lightbox-display-client" class="text-gray-300 font-semibold">Avenue Retail corp</p>
+              </div>
+              <div>
+                <p class="text-gray-500">SERVICES</p>
+                <p id="lightbox-display-services" class="text-gray-300 font-semibold">Branding, Web Design</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button id="lightbox-next-btn" class="hidden lg:flex flex-shrink-0 bg-gray-900/80 hover:bg-[#fddb27] hover:text-[#13162a] text-white p-4 rounded-full transition-all active:scale-95" aria-label="Next project">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer Swipe Indicators -->
+      <div id="lightbox-mobile-nav" class="lg:hidden flex justify-between p-6 border-t border-gray-900 bg-[#181c33]/50">
+        <button id="lightbox-mobile-prev" class="bg-gray-900 text-white py-3 px-6 hover:bg-[#fddb27] hover:text-[#13162a] transition-all font-mono font-bold text-xs uppercase tracking-wider flex items-center space-x-2">
+          <span>&larr; PREV</span>
+        </button>
+        <button id="lightbox-mobile-next" class="bg-gray-900 text-white py-3 px-6 hover:bg-[#fddb27] hover:text-[#13162a] transition-all font-mono font-bold text-xs uppercase tracking-wider flex items-center space-x-2">
+          <span>NEXT &rarr;</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main JS Application script linking -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
